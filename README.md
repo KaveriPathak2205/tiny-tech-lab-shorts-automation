@@ -8,8 +8,8 @@ It runs the YouTube channel **Tiny Tech Lab** ("technology explained simply"), p
 
 ## Demo
 
-<!-- Drag the demo video into this spot when editing the README on GitHub -->
-_Demo video: from a Telegram request to a finished Short._
+
+Uploading TinyTechLab_Demo_GitHub.mp4…
 
 ---
 
@@ -228,4 +228,4 @@ flowchart TB
 
 ---
 
-Built by [Your Name] · Channel: **Tiny Tech Lab** on YouTube
+Built by Kaveri Pathak · Channel: **Tiny Tech Lab** on YouTube
