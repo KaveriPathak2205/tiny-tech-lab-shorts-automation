@@ -8,8 +8,7 @@ It runs the YouTube channel **Tiny Tech Lab** ("technology explained simply"), p
 
 ## Demo
 
-
-Uploading TinyTechLab_Demo_GitHub.mp4…
+<video controls src="Tiny Tech Lab: AI-Powered YouTube Shorts Automation_Demo-1.mp4" title="Title"></video>
 
 ---
 
